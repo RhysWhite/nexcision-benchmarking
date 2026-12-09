@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this benchmarking release and the NEXCISION preprint."
+message: "Please cite the NEXCISION publication and the benchmarking release used."
 title: "NEXCISION benchmarking and manuscript analyses"
 type: software
 authors:
@@ -8,6 +8,11 @@ authors:
 repository-code: "https://github.com/RhysWhite/nexcision-benchmarking"
 url: "https://github.com/RhysWhite/nexcision-benchmarking"
 license: MIT
+doi: "10.5281/zenodo.21935598"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21935597"
+    description: "Concept DOI covering all benchmarking releases"
 version: 0.1.0
 date-released: 2026-08-15
 abstract: >-
@@ -21,3 +26,17 @@ keywords:
   - phylogenetics
   - benchmarking
   - research software
+
+preferred-citation:
+  type: article
+  authors:
+    - family-names: White
+      given-names: Rhys T.
+  title: "NEXCISION: exact, validated, and scalable excision of genomic regions from phylogenomic NEXUS matrices"
+  journal: "Microbial Genomics"
+  year: 2026
+  month: 12
+  volume: 12
+  number: "001926"
+  doi: "10.1099/mgen.0.001926"
+  url: "https://doi.org/10.1099/mgen.0.001926"

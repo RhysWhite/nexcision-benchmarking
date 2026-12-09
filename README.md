@@ -5,6 +5,9 @@
 </p>
 
 <p align="center">
+  <a href="https://doi.org/10.1099/mgen.0.001926">
+    <img src="https://img.shields.io/badge/Microbial%20Genomics-10.1099%2Fmgen.0.001926-008b80" alt="Published in Microbial Genomics: DOI 10.1099/mgen.0.001926">
+  </a>
   <img src="https://img.shields.io/badge/Experiment%201-complete-2ea44f" alt="Experiment 1 complete">
   <img src="https://img.shields.io/badge/Experiment%202-complete-2ea44f" alt="Experiment 2 complete">
   <img src="https://img.shields.io/badge/synthetic%20cases-1%2C000%2F1%2C000-2ea44f" alt="1,000 of 1,000 synthetic cases passed">
@@ -17,16 +20,35 @@
 
 # NEXCISION benchmarking
 
-This repository contains the **validation, benchmarking, analysis and manuscript materials** for [NEXCISION](https://github.com/RhysWhite/nexcision).
+This is the companion reproducibility repository for [NEXCISION](https://github.com/RhysWhite/nexcision), containing the validation, benchmarking, analysis code, results and figure sources underlying the peer-reviewed article published on 9 December 2026.
+
+> White RT. **NEXCISION: exact, validated, and scalable excision of genomic regions from phylogenomic NEXUS matrices.** *Microbial Genomics*. 2026;12:001926. doi: [10.1099/mgen.0.001926](https://doi.org/10.1099/mgen.0.001926)
+
+[Open-access article](https://doi.org/10.1099/mgen.0.001926) · [Software repository](https://github.com/RhysWhite/nexcision) · [Archived benchmarking release](https://doi.org/10.5281/zenodo.21935598)
+
+<p align="center">
+  <a href="https://doi.org/10.1099/mgen.0.001926">
+    <img src="assets/published_graphical_abstract.png" alt="Published NEXCISION graphical abstract: coordinate-based exclusion, exact site excision, validation and provenance" width="1000">
+  </a>
+</p>
+
+Graphical abstract reproduced from [White (2026)](https://doi.org/10.1099/mgen.0.001926), © 2026 the author, under the [CC BY-NC 4.0 licence](https://creativecommons.org/licenses/by-nc/4.0/). This image is not covered by the repository MIT licence.
 
 It is intentionally separate from the user-facing software repository. Users who only want to install and run NEXCISION do not need to download the experiments or manuscript analyses maintained here.
 
-## Study design
+## Published study design
+
+The formal experiments reported in the article evaluated the frozen **NEXCISION v0.1.0** release. Experiments 1 and 2 constitute the published validation and scalability study.
 
 | Experiment | Question | Status |
 |---|---|---|
 | [1. Formal correctness](experiments/experiment_1_correctness/) | Does NEXCISION remove exactly the intended rows and preserve everything else? | **Complete** |
 | [2. Scalability](experiments/experiment_2_scalability/) | How do runtime and memory scale with matrix size and interval count? | **Complete** |
+
+### Planned work (not part of the published study)
+
+| Experiment | Question | Status |
+|---|---|---|
 | [3. Independent equivalence](experiments/experiment_3_equivalence/) | Does NEXCISION reproduce independently derived masking results? | Planned |
 | [4. Biological impact](experiments/experiment_4_biological_impact/) | How does masking affect SNP distances, clustering and phylogenetic interpretation? | Planned |
 
@@ -35,7 +57,8 @@ It is intentionally separate from the user-facing software repository. Users who
 - **1,000/1,000** deterministic synthetic matrices passed.
 - **304,000** coordinate-labelled site rows were evaluated.
 - **113,740** rows were correctly removed and **190,260** were correctly retained.
-- **3** genuine SPANDx matrices passed compatibility checks.
+- **3** genuine SPANDx matrices passed all **6/6** compatibility checks.
+- **17/17** fixed correctness and preservation cases and one separate all-sites safety case passed.
 - **26/26** malformed-input and output-safety cases passed.
 - **9/9** property-based invariants passed across **1,800** generated examples.
 - **12/12** deliberately introduced implementation faults were detected.
@@ -115,7 +138,7 @@ python scripts/verify_repository.py
 
 ## Software evaluated
 
-Experiment 1 evaluated the exact wheel stored at:
+The formal experiments evaluated NEXCISION v0.1.0. The wheel frozen for archival reproducibility and revalidation is stored at:
 
 ```text
 software/nexcision-0.1.0-py3-none-any.whl
@@ -133,7 +156,7 @@ The wheel is stored here because it is small and ensures that the experimental r
 
 The three genuine SPANDx matrices used during Experiment 1 are **not committed** to this repository. Their filenames, characteristics and SHA-256 checksums are recorded in [`data/real_inputs/README.md`](data/real_inputs/README.md). Synthetic matrices are generated locally and excluded from version control.
 
-## Manuscript outputs
+## Publication materials
 
 Publication figures, tables and supplementary material are generated from version-controlled analysis scripts and stored under [`manuscript/`](manuscript/). Compact source measurements remain under the relevant experiment directory, separate from polished manuscript products.
 
@@ -164,7 +187,11 @@ Publication figures, tables and supplementary material are generated from versio
 
 ## Citation
 
-Citation metadata for this repository are provided in [`CITATION.cff`](CITATION.cff). The NEXCISION methods and validation are described in the bioRxiv & medRxiv preprint [White (2026)](https://doi.org/10.64898/2026.07.26.740842). For reproducible reuse of these analyses, cite the relevant tagged releases of both NEXCISION and this benchmarking repository.
+Please cite the published article:
+
+> White RT. **NEXCISION: exact, validated, and scalable excision of genomic regions from phylogenomic NEXUS matrices.** *Microbial Genomics*. 2026;12:001926. doi: [10.1099/mgen.0.001926](https://doi.org/10.1099/mgen.0.001926)
+
+Citation metadata are provided in [`CITATION.cff`](CITATION.cff). For reproducible reuse, also cite the relevant tagged software and benchmarking releases. The benchmarking archive DOI is [10.5281/zenodo.21935598](https://doi.org/10.5281/zenodo.21935598); the concept DOI covering all benchmarking releases is [10.5281/zenodo.21935597](https://doi.org/10.5281/zenodo.21935597).
 
 ## License
 
