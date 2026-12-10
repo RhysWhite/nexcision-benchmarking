@@ -1,0 +1,50 @@
+{
+  "inputs": {
+    "reference": {
+      "path": "core.ref.fa",
+      "sha256": "663170360e9fc70b55e1f561e8dc7293831172d7b697b656d4cd3de85841a01f"
+    },
+    "regions": {
+      "path": "regions.bed",
+      "sha256": "221ace0e6450661c81e3d3e8e6eb8e4a4ddbd71557a73311f2e6e1225e6df19c"
+    },
+    "table": {
+      "path": "core.tab",
+      "sha256": "1fea3c8fc3951336e437e33cbc2ba2c7b45a46e2bc0cfd1961956606fb199d39"
+    }
+  },
+  "outputs": {
+    "filtered": {
+      "path": "filtered.aln",
+      "sha256": "1bc825e12d36af232e38d8c44b9712166b96126e13c02b712d17966e7d473007"
+    },
+    "region_counts": {
+      "path": "fasta-counts.tsv",
+      "sha256": "bd11924573a15acb91afebfa897c801e9e38b85ff03b72bdb002a47a24582a09"
+    },
+    "site_map": {
+      "path": "sites.tsv",
+      "sha256": "134c1730e2ce5c9c266ccf01a36532dea2a2784e6e74ecc35c1530bc09f49555"
+    }
+  },
+  "parameters": {
+    "allow_empty": false,
+    "include_reference": true,
+    "input_format": "snippy-tab",
+    "output_format": "fasta",
+    "region_format": "bed"
+  },
+  "results": {
+    "contigs": 2,
+    "matrix_rows_read": 10,
+    "regions_loaded": 4,
+    "rows_kept": 6,
+    "rows_removed": 4,
+    "samples": 3
+  },
+  "schema": "nexcision-snippy-v1",
+  "software": {
+    "name": "NEXCISION",
+    "version": "0.2.0"
+  }
+}

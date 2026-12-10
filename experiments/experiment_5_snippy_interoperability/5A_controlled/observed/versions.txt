@@ -1,0 +1,4 @@
+afdaaabec50c85de8e02815a0e434b4a1d3f1194
+snippy 4.6.0
+snippy-core 4.6.0
+Python 3.10.14

@@ -21,3 +21,10 @@ jobs:
 
       - name: Run dependency-free repository audit
         run: python scripts/verify_repository.py
+
+      - name: Verify Snippy interoperability evidence
+        run: |
+          cd experiments/experiment_5_snippy_interoperability
+          sha256sum -c package.sha256
+          cd 5A_controlled
+          python audit.py

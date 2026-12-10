@@ -1,0 +1,21 @@
+PASS: 11 original artifact hashes
+PASS: reference replicon lengths 40000 and 16000
+PASS: all reference sequences identical
+PASS: sample reference axes identical
+PASS: mutation truth independently reconstructed from assemblies (10 sites)
+PASS: unmasked Snippy SNP table matches assembly truth
+PASS: native masked table matches independent truth (6 sites)
+PASS: native and NEXCISION tables byte-identical
+PASS: per-region counts and coordinate conversion independently verified
+PASS: table and FASTA counts byte-identical
+PASS: alignment-column map exact
+PASS: FASTA allele truth exact
+PASS: native and NEXCISION FASTA byte-identical (this fixture)
+PASS: mask union 4502 bp; summed interval lengths 4503 bp
+PASS: native masked alignment statistics match mask union
+PASS: report.json result counts exact
+PASS: report.json all input/output digests verified
+PASS: fasta-report.json result counts exact
+PASS: fasta-report.json all input/output digests verified
+PASS: development commit and tool versions recorded
+INDEPENDENT AUDIT: PASS (20 checks)

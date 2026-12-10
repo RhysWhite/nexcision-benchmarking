@@ -52,6 +52,10 @@ The formal experiments reported in the article evaluated the frozen **NEXCISION 
 | [3. Independent equivalence](experiments/experiment_3_equivalence/) | Does NEXCISION reproduce independently derived masking results? | Planned |
 | [4. Biological impact](experiments/experiment_4_biological_impact/) | How does masking affect SNP distances, clustering and phylogenetic interpretation? | Planned |
 
+### Post-publication interoperability
+
+[Experiment 5 — Snippy interoperability](experiments/experiment_5_snippy_interoperability/) records controlled and generated-matrix validation of the optional Snippy adapter developed for v0.3.0. These results are separate from the published v0.1.0 experiments.
+
 ## Experiment 1 headline results
 
 - **1,000/1,000** deterministic synthetic matrices passed.
@@ -87,7 +91,8 @@ nexcision-benchmarking/
 │   ├── experiment_1_correctness/     # completed formal validation
 │   ├── experiment_2_scalability/     # runtime and memory benchmarks
 │   ├── experiment_3_equivalence/     # independent-method comparison
-│   └── experiment_4_biological_impact/
+│   ├── experiment_4_biological_impact/
+│   └── experiment_5_snippy_interoperability/ # post-publication validation
 ├── data/                             # data-access notes; large/private inputs excluded
 ├── manuscript/
 │   ├── figure_legends/

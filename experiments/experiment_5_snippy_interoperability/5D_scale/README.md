@@ -1,0 +1,5 @@
+# Synthetic scale and repeatability
+
+Four two-replicon configurations; each processed as SNP table and FASTA with three independent runs. Peak RSS measured for the child process using Linux `os.wait4` (KiB), wall time using `time.perf_counter`. The reported peak RSS is not total benchmark-driver memory. Tables and site maps match independent expected hashes; all four output hashes are identical across repetitions. Largest input table: 101,383,300 bytes (96.69 MiB); median 23.58 s (table), 27.28 s (FASTA). Maximum observed RSS 384.51 MiB. No NEXUS scaling or performance comparison against native Snippy was performed.
+
+Reproduce from the tested clean source checkout on Linux with `python validate-snippy-scale.py --repo /path/to/nexcision --out /path/to/new-directory`. The driver generates all inputs and independently verifies each run. Summary derived from the uploaded operator log; hostname redacted, all measured values and hashes preserved. Full benchmark not independently rerun during packaging.
