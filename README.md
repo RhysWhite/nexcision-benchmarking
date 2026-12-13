@@ -24,7 +24,7 @@ This is the companion reproducibility repository for [NEXCISION](https://github.
 
 > White RT. **NEXCISION: exact, validated, and scalable excision of genomic regions from phylogenomic NEXUS matrices.** *Microbial Genomics*. 2026;12:001926. doi: [10.1099/mgen.0.001926](https://doi.org/10.1099/mgen.0.001926)
 
-[Open-access article](https://doi.org/10.1099/mgen.0.001926) · [Software repository](https://github.com/RhysWhite/nexcision) · [Archived benchmarking release](https://doi.org/10.5281/zenodo.21935598)
+[Open-access article](https://doi.org/10.1099/mgen.0.001926) · [Software repository](https://github.com/RhysWhite/nexcision) · [Original published benchmarking archive](https://doi.org/10.5281/zenodo.21935598)
 
 <p align="center">
   <a href="https://doi.org/10.1099/mgen.0.001926">
@@ -54,7 +54,7 @@ The formal experiments reported in the article evaluated the frozen **NEXCISION 
 
 ### Post-publication interoperability
 
-[Experiment 5 — Snippy interoperability](experiments/experiment_5_snippy_interoperability/) records controlled and generated-matrix validation of the optional Snippy adapter developed for v0.3.0. These results are separate from the published v0.1.0 experiments.
+[Experiment 5 — Snippy interoperability](experiments/experiment_5_snippy_interoperability/) records controlled and generated-matrix validation of the optional Snippy adapter developed for v0.3.0. These results are separate from the published v0.1.0 experiments. Benchmarking repository v0.2.0 adds Experiment 5; its version is independent of the NEXCISION software version. Use the tagged benchmarking release for reproducibility.
 
 ## Experiment 1 headline results
 
@@ -196,7 +196,7 @@ Please cite the published article:
 
 > White RT. **NEXCISION: exact, validated, and scalable excision of genomic regions from phylogenomic NEXUS matrices.** *Microbial Genomics*. 2026;12:001926. doi: [10.1099/mgen.0.001926](https://doi.org/10.1099/mgen.0.001926)
 
-Citation metadata are provided in [`CITATION.cff`](CITATION.cff). For reproducible reuse, also cite the relevant tagged software and benchmarking releases. The benchmarking archive DOI is [10.5281/zenodo.21935598](https://doi.org/10.5281/zenodo.21935598); the concept DOI covering all benchmarking releases is [10.5281/zenodo.21935597](https://doi.org/10.5281/zenodo.21935597).
+Citation metadata are provided in [`CITATION.cff`](CITATION.cff). For reproducible reuse, also cite the relevant tagged software and benchmarking releases. The original published benchmarking archive (v0.1.0) DOI is [10.5281/zenodo.21935598](https://doi.org/10.5281/zenodo.21935598); the concept DOI covering all benchmarking releases is [10.5281/zenodo.21935597](https://doi.org/10.5281/zenodo.21935597).
 
 ## License
 

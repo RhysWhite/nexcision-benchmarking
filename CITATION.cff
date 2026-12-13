@@ -8,17 +8,15 @@ authors:
 repository-code: "https://github.com/RhysWhite/nexcision-benchmarking"
 url: "https://github.com/RhysWhite/nexcision-benchmarking"
 license: MIT
-doi: "10.5281/zenodo.21935598"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.21935597"
     description: "Concept DOI covering all benchmarking releases"
-version: 0.1.0
-date-released: 2026-08-15
+version: 0.2.0
 abstract: >-
   Reproducible validation, benchmarking, downstream analysis and manuscript
-  materials for NEXCISION, a command-line tool for precise removal of
-  coordinate-labelled sites from transposed NEXUS matrices.
+  materials for NEXCISION, including the frozen NEXUS validation and separate
+  post-publication Snippy interoperability and scalability evidence.
 keywords:
   - bioinformatics
   - genomics
