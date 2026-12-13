@@ -196,7 +196,7 @@ Please cite the published article:
 
 > White RT. **NEXCISION: exact, validated, and scalable excision of genomic regions from phylogenomic NEXUS matrices.** *Microbial Genomics*. 2026;12:001926. doi: [10.1099/mgen.0.001926](https://doi.org/10.1099/mgen.0.001926)
 
-Citation metadata are provided in [`CITATION.cff`](CITATION.cff). For reproducible reuse, also cite the relevant tagged software and benchmarking releases. The original published benchmarking archive (v0.1.0) DOI is [10.5281/zenodo.21935598](https://doi.org/10.5281/zenodo.21935598); the concept DOI covering all benchmarking releases is [10.5281/zenodo.21935597](https://doi.org/10.5281/zenodo.21935597).
+Citation metadata are provided in [`CITATION.cff`](CITATION.cff). For reproducible reuse, also cite the relevant tagged software and benchmarking releases. The original published benchmarking archive (v0.1.0) DOI is [10.5281/zenodo.21935598](https://doi.org/10.5281/zenodo.21935598); the extended benchmarking archive (v0.2.0), including Experiment 5, is [10.5281/zenodo.25151504](https://doi.org/10.5281/zenodo.25151504). The concept DOI covering all benchmarking releases is [10.5281/zenodo.21935597](https://doi.org/10.5281/zenodo.21935597).
 
 ## License
 
